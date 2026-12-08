@@ -1,5 +1,5 @@
 import React from 'react';
-import { Closing, FileCard, Header, NavLink, Route, Routes, useLocation } from '@instinct/files';
+import { Closing, FileCard, Header, NavLink, Route, Routes, useLocation } from './kit';
 import { AppProvider, useApp } from './state';
 import {
     AccountScreen,

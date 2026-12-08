@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Link, useNavigate } from '@instinct/files';
+import { Link, useNavigate } from './kit';
 import { AREAS, DEMO_REQUESTS, PATIENT_DEFAULT, PROVIDERS, SERVICES, serviceById, type ServiceId } from './data';
 import { etaMinutes, formatEta, formatKm, haversineKm, nearestAreaName } from './geo';
 import { MapView, type MapPin } from './MapView';

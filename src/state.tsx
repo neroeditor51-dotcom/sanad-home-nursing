@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
-import { useLocalState } from '@instinct/files';
+import { useLocalState } from './kit';
 import type { ServiceId } from './data';
 import { PATIENT_DEFAULT } from './data';
 
