@@ -2,6 +2,8 @@
 
 تطبيق ويب بالعربي (RTL) لتوصيل المريض بأقرب مقدم خدمة تمريض منزلية في القاهرة. React + TypeScript + Vite، بدون سيرفر.
 
+**نسخة شغالة:** <https://neroeditor51-dotcom.github.io/sanad-home-nursing/>
+
 ![لقطة من التطبيق](docs/screenshot.png)
 
 ## الأساس: المكان
